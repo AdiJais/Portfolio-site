@@ -1,0 +1,237 @@
+@font-face {
+  font-family: "Pixelify Sans";
+  src: url("./pixel.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+#games {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "title" "instructions" "field" "controls";
+  max-width: 35rem;
+  padding-block: 0.75rem 2rem;
+  --rune: var(--pine);
+  gap: 1rem;
+}
+@media (prefers-color-scheme: dark) {
+  #games {
+    --rune: var(--gold);
+  }
+}
+#games h1 {
+  grid-area: title;
+  font:
+    600 clamp(2rem, 6vw, 3rem)/1 "Pixelify Sans",
+    Inter,
+    sans-serif;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+  margin: 0;
+  color: var(--rune);
+}
+.runes {
+  display: contents;
+}
+.instructions {
+  grid-area: instructions;
+}
+#games p {
+  margin: 0;
+}
+#games .count {
+  margin: 0.85rem 0 0.45rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+#games progress {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 0.75rem;
+  border: 1px solid var(--rune);
+  background: transparent;
+  color: var(--rune);
+}
+#games progress::-webkit-progress-bar {
+  background: transparent;
+}
+#games progress::-webkit-progress-value {
+  background: var(--rune);
+}
+#games progress::-moz-progress-bar {
+  background: var(--rune);
+}
+.runes canvas {
+  grid-area: field;
+  display: block;
+  width: 100%;
+  height: auto;
+  align-self: center;
+  image-rendering: pixelated;
+  outline: 2px solid var(--rune);
+  outline-offset: 3px;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.runes canvas:focus-visible {
+  outline: 4px double var(--accent);
+  outline-offset: 5px;
+}
+.complete canvas {
+  cursor: default;
+}
+.controls {
+  grid-area: controls;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 0.35rem;
+}
+.directions {
+  display: grid;
+  grid-template-columns: repeat(3, clamp(2.75rem, 5vw, 3rem));
+  gap: 0.42rem;
+}
+.directions button {
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid currentColor;
+}
+.directions button:first-child {
+  grid-column: 2;
+}
+.directions button:nth-child(2) {
+  grid-column: 1;
+}
+.runes button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.runes .collect,
+.runes .replay {
+  font-weight: 750;
+  color: var(--bg);
+  background: var(--rune);
+  border: 0;
+  padding: 0.75rem clamp(0.7rem, 1.25vw, 1.25rem);
+  min-height: 48px;
+}
+.replay {
+  margin-left: auto;
+}
+.directions span {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  white-space: nowrap;
+  font-size: 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.35rem;
+  pointer-events: none;
+}
+.directions button:nth-child(2) span {
+  left: 0;
+}
+.directions button[data-move="Down"] span {
+  bottom: calc(200% + .42rem);
+}
+.directions button:focus-visible {
+  z-index: 1;
+  color: var(--rune);
+}
+.directions:not(.dismiss) button:focus-visible span {
+  display: block;
+}
+@media (hover: hover) {
+  .directions button:hover {
+    z-index: 2;
+    color: var(--rune);
+  }
+  .directions:not(.dismiss) button:hover span {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes pixel-hop {
+    50% {
+      transform: translateY(-3px);
+    }
+  }
+  .runes button:focus-visible svg {
+    animation: pixel-hop 0.18s ease-out;
+  }
+  @media (hover: hover) {
+    .runes button:hover svg {
+      animation: pixel-hop 0.18s ease-out;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .runes button:is(:focus-visible, :active) {
+    background: var(--fg);
+    color: var(--bg);
+  }
+}
+@media (min-width: 60rem), (orientation: landscape) and (min-width: 35rem) {
+  #games {
+    max-width: 80rem;
+    grid-template-columns: minmax(0, 1.9fr) minmax(19rem, 1fr);
+    grid-template-areas: "field title" "field instructions" "field controls";
+    grid-template-rows: 1fr auto 1fr;
+    gap: 1.1rem 5%;
+    padding-block: clamp(2rem, 7vh, 5rem);
+    font-size: clamp(1rem, 1.45vw, 1.125rem);
+  }
+  #games h1 {
+    align-self: end;
+    font-size: clamp(2.2rem, 4.4vw, 3.55rem);
+  }
+  .controls {
+    align-self: start;
+    margin: 0;
+  }
+}
+@media (orientation: landscape) and (max-height: 32rem) {
+  #games {
+    padding-block: 0.75rem;
+    row-gap: 0.5rem;
+    grid-template-rows: auto auto auto;
+    align-content: center;
+  }
+  #games h1 {
+    font-size: 1.7rem;
+  }
+  #games .count {
+    margin: 0.35rem 0;
+  }
+  .runes canvas {
+    max-width: calc(130svh - 8rem);
+    justify-self: center;
+  }
+  .directions {
+    grid-template-columns: repeat(3, 44px);
+  }
+  .top:has(#return-ai:not([hidden])) {
+    min-height: 3rem;
+    padding: 0;
+  }
+  .top #return-ai {
+    flex-basis: auto;
+  }
+  .controls {
+    align-self: center;
+  }
+}
+@media (max-width: 34.99rem) and (max-height: 27rem) {
+  .runes canvas {
+    max-width: max(12rem, calc(140svh - 12rem));
+  }
+  .controls {
+    padding-bottom: .5rem;
+  }
+}
