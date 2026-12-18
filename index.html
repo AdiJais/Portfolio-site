@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="theme-color" content="#082d28" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f2fff8" media="(prefers-color-scheme: light)" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aditya Jaiswal | Computer Vision, AI & Software</title>
+    <meta
+      name="description"
+      content="Aditya Jaiswal builds computer vision systems and software. Explore traffic tracking, inventory management and blockchain voting projects, internships and résumé."
+    />
+    <meta property="og:title" content="Aditya Jaiswal | AI & Software" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Aditya Jaiswal builds computer vision systems and software. Explore traffic tracking, inventory management and blockchain voting projects, internships and résumé."
+    />
+    <meta property="og:url" content="https://adijais.github.io/Portfolio-site/" />
+    <meta property="og:image" content="https://adijais.github.io/Portfolio-site/assets/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Aditya Jaiswal builds computer vision systems. Illustration of a camera drone."
+    />
+    <link rel="icon" href="assets/drone.svg" />
+    <link
+      rel="preload"
+      href="assets/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <noscript
+      ><style>
+        .case[data-secondary],
+        nav a[href="#games"] {
+          display: none;
+        }
+      </style></noscript
+    >
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <a href="#content" class="skip">Skip to content</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#ai">Aditya Jaiswal</a>
+        <nav aria-label="Portfolio">
+          <a href="#ai" aria-current="page">AI & Software</a
+          ><a href="#games">Game Dev</a>
+        </nav>
+        <a id="return-ai" href="#ai" hidden>Back to AI &amp; Software</a>
+        <div class="actions">
+          <a class="desktop" href="#projects">Projects</a>
+          <details id="menu">
+            <summary>
+              <span class="desktop">About</span><span class="mobile">Menu</span>
+            </summary>
+            <nav aria-label="Sections">
+              <a href="#projects">Projects</a
+              ><a href="#experience">Experience</a><a href="#skills">Skills</a
+              ><a href="#education">Education</a
+              ><a href="#leadership">Leadership</a
+              ><a href="#achievements">Achievements</a
+              ><a href="#certifications">Certifications</a
+              ><a href="#contact">Contact</a>
+            </nav>
+          </details>
+          <a class="button" href="mailto:aditya.jais2005@gmail.com"
+            ><svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 5H22V19H2Z M2 5L12 13 22 5" />
+            </svg>
+            Email me</a
+          >
+        </div>
+      </div>
+    </header>
+    <main id="content" tabindex="-1">
+      <div id="ai" class="wrap">
+        <div class="hero">
+          <div class="intro">
+            <strong class="mobile">Aditya Jaiswal</strong>
+            <h1>
+              I build <em>computer<br />vision</em> systems.
+            </h1>
+            <p>
+              Final-year AI & Data Science student <span>•</span> Navi Mumbai
+            </p>
+          </div>
+          <picture
+            ><source
+              media="(prefers-color-scheme: light)"
+              srcset="assets/drone-day.svg" />
+            <img
+              src="assets/drone.svg"
+              alt="Illustration of a camera drone"
+              width="500"
+              height="460"
+          /></picture>
+          <section id="projects" aria-label="Featured projects">
+            <div class="switch" hidden>
+              <button type="button" aria-pressed="true">Traffic</button
+              ><button type="button" aria-pressed="false">Inventory</button
+              ><button type="button" aria-pressed="false">Voting</button
+              ><span class="status">Open to work</span>
+            </div>
+            <div id="selection" aria-live="polite">
+              <article class="case">
+                <div class="diagram">
+                  <img
+                    src="assets/traffic.svg"
+                    width="520"
+                    height="266"
+                    alt="Illustrated intersection with tracking marks around cars"
+                  /><span>YOLOv8 · ByteTrack · Unity</span>
+                </div>
+                <div>
+                  <h2>Drone-Based AI Traffic Management</h2>
+                  <p>
+                    I tracked vehicles to estimate traffic density. Our Unity
+                    simulation used those estimates to adjust signal timings.
+                  </p>
+                  <details>
+                    <summary>
+                      Project details<span class="sr">
+                        for Drone-Based AI Traffic Management</span
+                      >
+                    </summary>
+                    <p>Team project · Aug 2025 – Mar 2026</p>
+                    <p>
+                      I simulated drone camera feeds in Unity 3D and built the
+                      vehicle detection and tracking pipeline with YOLOv8,
+                      PyTorch, OpenCV and Supervision.
+                    </p>
+                    <p>
+                      The same vehicle appeared across many frames. I used
+                      ByteTrack to maintain its ID and a counting line to record
+                      it only once.
+                    </p>
+                    <a
+                      href="https://github.com/AdiJais/Drone-Based_AI_Traffic_Management_System"
+                      >View repository
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg
+                    ></a>
+                  </details>
+                </div>
+              </article>
+              <article class="case" data-secondary>
+                <div class="diagram">
+                  <img
+                    src="assets/inventory.svg"
+                    width="520"
+                    height="266"
+                    alt="Illustration of three items with different stock levels"
+                    loading="lazy"
+                  /><span>Django · SQL Server</span>
+                </div>
+                <div>
+                  <h2>Inventory Management System</h2>
+                  <p>
+                    I built stock checks, alerts and reports for a college
+                    festival. Our system managed 100+ SKUs during the event.
+                  </p>
+                  <details>
+                    <summary>
+                      Project details<span class="sr">
+                        for Inventory Management System</span
+                      >
+                    </summary>
+                    <p>Team project · Jan – Apr 2025</p>
+                    <p>
+                      I developed the Django backend, SQL Server database, item
+                      tracking and reporting dashboard.
+                    </p>
+                    <p>
+                      During live updates, staff needed accurate stock counts. I
+                      validated each change, rejected negative quantities and
+                      triggered an alert when stock fell below a set threshold.
+                    </p>
+                    <a
+                      href="https://github.com/AdiJais/Inventory_Management_System"
+                      >View repository
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg
+                    ></a>
+                  </details>
+                </div>
+              </article>
+              <article class="case" data-secondary>
+                <div class="diagram">
+                  <img
+                    src="assets/voting.svg"
+                    width="520"
+                    height="266"
+                    alt="Illustration of linked blocks with check marks"
+                    loading="lazy"
+                  /><span>Ethereum · Solidity</span>
+                </div>
+                <div>
+                  <h2>Decentralized Voting System</h2>
+                  <p>
+                    I wrote smart contracts to prevent repeat votes from the
+                    same wallet. Our team tested the system in a simulation with
+                    50+ test voters.
+                  </p>
+                  <details>
+                    <summary>
+                      Project details<span class="sr">
+                        for Decentralized Voting System</span
+                      >
+                    </summary>
+                    <p>Team project · Dec 2024 – Jan 2025</p>
+                    <p>
+                      I implemented the voting logic in Solidity. We used Remix
+                      IDE for development and testing and MetaMask for wallet
+                      integration.
+                    </p>
+                    <p>
+                      A wallet could try to submit a second vote. I used a
+                      Solidity mapping to record addresses that had voted and
+                      reject repeat submissions.
+                    </p>
+                    <a href="https://github.com/AdiJais/blockchain"
+                      >View repository
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg
+                    ></a>
+                  </details>
+                </div>
+              </article>
+            </div>
+            <div class="links">
+              <div class="social">
+                <a href="https://linkedin.com/in/aditya-jaiswal-9aa2a31a1"
+                  >LinkedIn
+                  <svg
+                    aria-hidden="true"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                ><a href="https://github.com/AdiJais"
+                  >GitHub
+                  <svg
+                    aria-hidden="true"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 18L18 6M7 6H18V17" /></svg
+                ></a>
+              </div>
+              <a
+                class="button gold"
+                href="assets/Aditya-Jaiswal-Resume.pdf"
+                download
+                ><svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 2V16 M6 10L12 16 18 10 M3 16V21H21V16" />
+                </svg>
+                Download résumé</a
+              >
+            </div>
+          </section>
+        </div>
+        <div class="available">
+          <strong class="status">Open to work</strong
+          ><span
+            >I’m looking for internships and full-time roles in AI/ML and
+            software development.</span
+          >
+        </div>
+        <div class="body">
+          <section class="reveal">
+            <h2>More projects</h2>
+            <div>
+              <article class="compact" data-secondary>
+                <div class="diagram">
+                  <img
+                    src="assets/inventory.svg"
+                    width="520"
+                    height="266"
+                    alt="Illustration of three items with different stock levels"
+                    loading="lazy"
+                  /><span>Django · SQL Server</span>
+                </div>
+                <div>
+                  <h3>Inventory Management System</h3>
+                  <p>
+                    I built stock checks, alerts and reports for a college
+                    festival. Our system managed 100+ SKUs during the event.
+                  </p>
+                  <details>
+                    <summary>
+                      Project details<span class="sr">
+                        for Inventory Management System</span
+                      >
+                    </summary>
+                    <p>Team project · Jan – Apr 2025</p>
+                    <p>
+                      I developed the Django backend, SQL Server database, item
+                      tracking and reporting dashboard.
+                    </p>
+                    <p>
+                      During live updates, staff needed accurate stock counts. I
+                      validated each change, rejected negative quantities and
+                      triggered an alert when stock fell below a set threshold.
+                    </p>
+                    <a
+                      href="https://github.com/AdiJais/Inventory_Management_System"
+                      >View repository
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg
+                    ></a>
+                  </details>
+                </div>
+              </article>
+              <article class="compact" data-secondary>
+                <div class="diagram">
+                  <img
+                    src="assets/voting.svg"
+                    width="520"
+                    height="266"
+                    alt="Illustration of linked blocks with check marks"
+                    loading="lazy"
+                  /><span>Ethereum · Solidity</span>
+                </div>
+                <div>
+                  <h3>Decentralized Voting System</h3>
+                  <p>
+                    I wrote smart contracts to prevent repeat votes from the
+                    same wallet. Our team tested the system in a simulation with
+                    50+ test voters.
+                  </p>
+                  <details>
+                    <summary>
+                      Project details<span class="sr">
+                        for Decentralized Voting System</span
+                      >
+                    </summary>
+                    <p>Team project · Dec 2024 – Jan 2025</p>
+                    <p>
+                      I implemented the voting logic in Solidity. We used Remix
+                      IDE for development and testing and MetaMask for wallet
+                      integration.
+                    </p>
+                    <p>
+                      A wallet could try to submit a second vote. I used a
+                      Solidity mapping to record addresses that had voted and
+                      reject repeat submissions.
+                    </p>
+                    <a href="https://github.com/AdiJais/blockchain"
+                      >View repository
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg
+                    ></a>
+                  </details>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section id="experience" class="reveal">
+            <h2>Experience</h2>
+            <div>
+              <article>
+                <h3>TenJumps</h3>
+                <small>Intern · May – Jul 2026</small>
+                <p>
+                  I analyzed the Code Modernization Platform’s three-phase
+                  architecture and documented scoring, LLM prompt design, task
+                  generation and execution workflows.
+                </p>
+                <p>
+                  I contributed to a Project Manager AI agent that coordinated
+                  three specialized agents and helped improve the website
+                  interface and user workflows.
+                </p>
+              </article>
+              <article>
+                <h3>Bharat Electronics Limited (BEL)</h3>
+                <small>Intern · Jun 2026</small>
+                <p>
+                  I developed computer vision tools for real-time object
+                  detection and model comparison with YOLO26 and RT-DETR.
+                </p>
+                <p>
+                  I optimized inference with GPU/CUDA acceleration and
+                  contributed to performance evaluation and technical
+                  documentation.
+                </p>
+              </article>
+            </div>
+          </section>
+          <section id="skills">
+            <h2>Skills</h2>
+            <div>
+              <div class="group">
+                <h3>Languages</h3>
+                <span>Python</span><span>C++</span><span>C</span><span>C#</span
+                ><span>SQL</span><span>Dart</span><span>Solidity</span>
+              </div>
+              <div class="group">
+                <h3>AI & machine learning</h3>
+                <span>Computer Vision</span
+                ><span>Object Detection & Tracking</span
+                ><span>Generative AI</span><span>RAG</span><span>LLMs</span
+                ><span>Model Optimization</span>
+              </div>
+              <div class="group">
+                <h3>Frameworks & libraries</h3>
+                <span>Django</span><span>Flutter</span><span>PyTorch</span
+                ><span>YOLOv8</span><span>YOLO26</span><span>RT-DETR</span
+                ><span>OpenCV</span><span>ByteTrack</span><span>LangChain</span
+                ><span>Hugging Face</span><span>Supervision</span>
+              </div>
+              <div class="group">
+                <h3>Databases</h3>
+                <span>SQL Server</span><span>SQLite</span
+                ><span>PostgreSQL</span>
+              </div>
+              <div class="group">
+                <h3>Tools & platforms</h3>
+                <span>Git</span><span>VS Code</span><span>Visual Studio</span
+                ><span>Jupyter Notebook</span><span>n8n</span
+                ><span>Unity 3D</span><span>Unreal Engine</span
+                ><span>CUDA</span>
+              </div>
+              <div class="group">
+                <h3>Blockchain</h3>
+                <span>Ethereum</span><span>Remix IDE</span><span>MetaMask</span>
+              </div>
+            </div>
+          </section>
+          <section id="education">
+            <h2>Education</h2>
+            <div>
+              <h3>B.Tech. in Artificial Intelligence & Data Science</h3>
+              <p>
+                SIES Graduate School of Technology, Nerul · Mumbai University
+              </p>
+              <strong>CGPA 9.35/10</strong> · Expected May 2027
+            </div>
+          </section>
+          <section id="leadership">
+            <h2>Leadership</h2>
+            <div>
+              <h3>Game Team Head · Technical Team</h3>
+              <small>SIES GST · Oct 2024 – Present</small>
+              <p>
+                I led a team of 10+ members, coordinated technical workshops for
+                100+ participants and developed 2+ game prototypes with closed
+                beta testing. I organized the Byte Camp Hackathon and directed
+                GameJam for 50+ participants.
+              </p>
+            </div>
+          </section>
+          <section id="achievements">
+            <h2>Achievements</h2>
+            <div>
+              <h3>8th place · Technovate ’26 Capture The Flag</h3>
+              <p>
+                I competed with Captured The Flag at Ramrao Adik Institute of
+                Technology, D. Y. Patil University in April 2026.
+              </p>
+            </div>
+          </section>
+          <section id="certifications">
+            <h2>Certifications</h2>
+            <div>
+              <ul>
+                <li>
+                  <div>
+                    <a href="https://nptel.ac.in/verify/NOC-ECH6-MAPT-8MFAF"
+                      >Deep Learning · Elite, 73%
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                    ><small>IIT Ropar / NPTEL</small>
+                  </div>
+                  <span>Oct 2026</span>
+                </li>
+                <li>
+                  <div>
+                    Machine Learning Specialization<small
+                      >Stanford & DeepLearning.AI / Coursera</small
+                    >
+                  </div>
+                  <span>In progress</span>
+                </li>
+                <li>
+                  <div>
+                    <a
+                      href="https://ude.my/UC-69b3afdc-0f85-4d5b-a8de-4c907bfda5f8"
+                      >Complete Generative AI Course with LangChain & Hugging
+                      Face
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                    ><small>Udemy</small>
+                  </div>
+                  <span>Dec 2025</span>
+                </li>
+                <li>
+                  <div>
+                    <a
+                      href="https://ude.my/UC-8519052c-8b6d-41d5-b4fc-7395e63978f9"
+                      >Complete N8N and AI Automation Masterclass
+                      <svg
+                        aria-hidden="true"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                    ><small>Udemy</small>
+                  </div>
+                  <span>Dec 2025</span>
+                </li>
+                <li>
+                  <div>
+                    <a href="assets/Outskill-Generative-AI.pdf" target="_blank" rel="noopener">
+                      Generative AI Mastermind (PDF)<span class="sr">, opens in a new tab</span>
+                      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 18L18 6M7 6H18V17" />
+                      </svg>
+                    </a>
+                    <small>Outskill</small></div>
+                  <span>Jun 2025</span>
+                </li>
+                <li>
+                  <div>
+                    <a href="assets/SIES-Blockchain.pdf" target="_blank" rel="noopener">
+                      Blockchain Technology (PDF)<span class="sr">, opens in a new tab</span>
+                      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 18L18 6M7 6H18V17" />
+                      </svg>
+                    </a>
+                    <small>SIES GST</small></div>
+                  <span>Jan 2025</span>
+                </li>
+              </ul>
+              <details>
+                <summary>View all certifications</summary>
+                <ul>
+                  <li>
+                    <div>
+                      <a href="https://coursera.org/verify/JX9RPUQMX94P"
+                        >Programming Fundamentals
+                        <svg
+                          aria-hidden="true"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                      ><small>Duke University / Coursera</small>
+                    </div>
+                    <span>Jan 2024</span>
+                  </li>
+                  <li>
+                    <div>
+                      <a href="https://coursera.org/verify/JFQK8HHP8LF3"
+                        >Writing, Running, and Fixing Code in C
+                        <svg
+                          aria-hidden="true"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                      ><small>Duke University / Coursera</small>
+                    </div>
+                    <span>Feb 2024</span>
+                  </li>
+                  <li>
+                    <div>
+                      <a href="https://coursera.org/verify/RFCSDPFTDNFX"
+                        >Pointers, Arrays, and Recursion
+                        <svg
+                          aria-hidden="true"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                      ><small>Duke University / Coursera</small>
+                    </div>
+                    <span>Jun 2024</span>
+                  </li>
+                </ul>
+              </details>
+            </div>
+          </section>
+          <section id="contact">
+            <div class="contact-title">
+              <h2>Contact</h2>
+              <a class="up" href="#ai" aria-label="Back to top"
+                ><svg
+                  aria-hidden="true"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M12 21V3M4 11L12 3L20 11" /></svg
+                ><span role="tooltip">Back to top</span></a
+              >
+            </div>
+            <div>
+              <a class="address" href="mailto:aditya.jais2005@gmail.com"
+                >aditya.jais2005@gmail.com</a
+              >
+              <div class="social">
+                <a href="https://linkedin.com/in/aditya-jaiswal-9aa2a31a1"
+                  >LinkedIn
+                  <svg
+                    aria-hidden="true"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 18L18 6M7 6H18V17" /></svg></a
+                ><a href="https://github.com/AdiJais"
+                  >GitHub
+                  <svg
+                    aria-hidden="true"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 18L18 6M7 6H18V17" /></svg
+                ></a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div class="wrap" id="games" hidden>
+        <h1>Game projects coming soon</h1>
+        <p id="game-message" role="status"></p>
+      </div>
+    </main>
+    <div class="dock">
+      <a class="button" href="mailto:aditya.jais2005@gmail.com"
+        ><svg
+          aria-hidden="true"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M2 5H22V19H2Z M2 5L12 13 22 5" />
+        </svg>
+        Email me</a
+      ><a class="button gold" href="assets/Aditya-Jaiswal-Resume.pdf" download
+        ><svg
+          aria-hidden="true"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 2V16 M6 10L12 16 18 10 M3 16V21H21V16" />
+        </svg>
+        Download résumé</a
+      >
+    </div>
+  </body>
+</html>
